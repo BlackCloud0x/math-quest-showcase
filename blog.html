@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Notes · Phuong Vu</title>
+    <title>Notes · Math Quest</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,7 +15,7 @@
   </head>
   <body>
     <header class="wrap site-header">
-      <a class="logo" href="index.html">Phuong Vu</a>
+      <a class="logo" href="index.html">Math Quest</a>
       <nav class="nav" aria-label="Main">
         <a href="index.html">Home</a>
         <a href="blog.html" aria-current="page">Notes</a>
@@ -26,29 +26,27 @@
     <main class="wrap">
       <article class="article">
         <p class="kicker">Blog</p>
-        <h1>Shipping Math Quest without breaking production</h1>
-        <p class="meta">December 14, 2026 · Phuong Vu</p>
+        <h1>How Math Quest plays</h1>
+        <p class="meta">December 14, 2026 · The Math Quest team</p>
         <p>
-          Math Quest is a kids’ math battle game our team built for class. My
-          job was the unglamorous part: tests on every pull request, automatic
-          staging deploys, and a promote button for production.
+          Math Quest is a turn-based math game for kids. A player picks a hero,
+          opens the world map, and battles monsters by answering questions.
+          Correct answers deal damage. Wrong answers cost hit points.
         </p>
         <p>
-          The game itself is simple on purpose. A child picks a hero, walks a
-          map, and answers questions to attack a monster. If they miss, they can
-          ask a wizard for a hint. That hint has to be kid-safe, so we never
-          show the answer in the help text.
+          The map has five stages: Addition Meadow, Subtraction Swamp,
+          Multiplication Mountain, Division Desert, and Mixed Castle. Each stage
+          has three monsters and a boss. Defeat one to unlock the next.
         </p>
         <p>
-          Near the end of the sprint I added a second grader account,
-          <strong>grader-pro</strong>, already through the first four stages so
-          reviewers could try Stage 5 without grinding. I also wrote a reset
-          command for our A/B test page so course bots start from zero
-          impressions.
+          If a question is too hard, the wizard can help. Hints walk through the
+          steps without saying the answer out loud, so kids still get to solve
+          it themselves.
         </p>
         <p>
-          This little site is the HTML and CSS version of that story: a home
-          page for the project and this post as the blog theme.
+          The game is built with Django, Postgres, and htmx, and it runs in the
+          browser—no app install. This site is a small HTML and CSS project page
+          for the team.
         </p>
         <p>
           <a href="https://math-app-oyy0.onrender.com">Play Math Quest</a>
@@ -59,7 +57,7 @@
     </main>
 
     <footer class="wrap site-footer">
-      <p>A short blog post for the CSS theme assignment.</p>
+      <p>A short note from the Math Quest team.</p>
     </footer>
   </body>
 </html>

@@ -50,30 +50,28 @@
         </article>
         <article class="card">
           <p class="kicker">How we built it</p>
-          <h2>A website anyone can open</h2>
+          <h2>Django + htmx</h2>
           <p>
-            No app store. It runs in the browser, on Django and Postgres, and we
-            host it on Render.
+            Django, Postgres, and htmx, hosted on Render with a Neon database.
           </p>
         </article>
         <article class="card challenges">
           <p class="kicker">What was hard</p>
-          <h2>Three things we spent extra time on</h2>
+          <h2>Three harder features</h2>
           <ul>
             <li>
-              <strong>Fights that update live.</strong> When you answer, the
-              health bars and the next question change right there. You do not
-              wait for a whole new page.
+              <strong>Live battles.</strong> HP and questions update with htmx,
+              and the same form still works if JavaScript is off.
             </li>
             <li>
-              <strong>Not breaking the live game.</strong> Every change runs
-              tests before it can merge. A practice site updates on its own. The
-              real site only goes live when we promote it.
+              <strong>CI and CD.</strong> Every pull request runs lint and tests.
+              Merging to main deploys staging; production is a separate promote
+              step.
             </li>
             <li>
-              <strong>The wizard.</strong> It is an AI tutor. It has to explain
-              the steps without giving away the answer, stop after too many
-              hints in one day, and still say something useful if the AI fails.
+              <strong>AI wizard.</strong> Hints come back as validated JSON,
+              never leak the answer, are limited per player per day, and fall
+              back to a canned hint if the model fails.
             </li>
           </ul>
         </article>

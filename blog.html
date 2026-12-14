@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notes · Phuong Vu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="wrap site-header">
+      <a class="logo" href="index.html">Phuong Vu</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="blog.html" aria-current="page">Notes</a>
+        <a href="https://math-app-oyy0.onrender.com" target="_blank" rel="noreferrer">Play the game</a>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <article class="article">
+        <p class="kicker">Blog</p>
+        <h1>Shipping Math Quest without breaking production</h1>
+        <p class="meta">December 14, 2026 · Phuong Vu</p>
+        <p>
+          Math Quest is a kids’ math battle game our team built for class. My
+          job was the unglamorous part: tests on every pull request, automatic
+          staging deploys, and a promote button for production.
+        </p>
+        <p>
+          The game itself is simple on purpose. A child picks a hero, walks a
+          map, and answers questions to attack a monster. If they miss, they can
+          ask a wizard for a hint. That hint has to be kid-safe, so we never
+          show the answer in the help text.
+        </p>
+        <p>
+          Near the end of the sprint I added a second grader account,
+          <strong>grader-pro</strong>, already through the first four stages so
+          reviewers could try Stage 5 without grinding. I also wrote a reset
+          command for our A/B test page so course bots start from zero
+          impressions.
+        </p>
+        <p>
+          This little site is the HTML and CSS version of that story: a home
+          page for the project and this post as the blog theme.
+        </p>
+        <p>
+          <a href="https://math-app-oyy0.onrender.com">Play Math Quest</a>
+          ·
+          <a href="index.html">Back home</a>
+        </p>
+      </article>
+    </main>
+
+    <footer class="wrap site-footer">
+      <p>A short blog post for the CSS theme assignment.</p>
+    </footer>
+  </body>
+</html>

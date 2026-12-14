@@ -1,0 +1,17 @@
+/* Colors and fonts for the Math Quest showcase. Other files use these variables. */
+:root {
+  --mq-purple: #6c4bd8;
+  --mq-purple-dark: #5236b0;
+  --mq-gold: #f6b93b;
+  --mq-green: #2ecc71;
+  --mq-green-dark: #1f7a3a;
+  --mq-sky: #eef3ff;
+  --mq-ink: #2b2d42;
+  --mq-white: #ffffff;
+  --mq-muted: #555555;
+  --mq-card: #ffffff;
+  --mq-shadow: 0 10px 30px rgba(43, 45, 66, 0.08);
+
+  --mq-font-body: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  --mq-font-display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+}

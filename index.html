@@ -17,11 +17,11 @@
     <main class="wrap">
       <section class="hero">
         <p class="kicker">Team project</p>
-        <h1>Math Quest is a math battle game for kids.</h1>
+        <h1>Math Quest is a math game for kids.</h1>
         <p>
-          Players ages 6–10 answer addition, subtraction, multiplication, and
-          division questions to defeat monsters and save the kingdom. Built as a
-          team class project with Django, Postgres, and htmx.
+          We built a small game where kids practice math by fighting monsters.
+          You pick a hero, answer questions, and move across a map. This was our
+          class project.
         </p>
         <div class="actions">
           <a class="btn btn-gold" href="https://math-app-oyy0.onrender.com" target="_blank" rel="noreferrer">Open Math Quest</a>
@@ -32,46 +32,48 @@
       <section class="grid">
         <article class="card">
           <p class="kicker">How it works</p>
-          <h2>Pick a hero, battle monsters</h2>
+          <h2>Answer questions, beat the monster</h2>
           <p>
-            Choose a hero, walk the world map, and attack with correct answers.
-            Miss a question and the wizard can offer a kid-safe hint—without
-            giving away the answer.
+            Right answers deal damage. If a kid gets stuck, a wizard can walk
+            them through the problem. It helps with the steps, but it will not
+            just tell them the answer.
           </p>
         </article>
         <article class="card">
-          <p class="kicker">The game</p>
-          <h2>Five stages</h2>
+          <p class="kicker">What you play</p>
+          <h2>Five worlds, one skill at a time</h2>
           <p>
-            Addition Meadow, Subtraction Swamp, Multiplication Mountain,
-            Division Desert, and Mixed Castle. Defeat each monster to unlock the
-            next.
+            Kids start with addition, then subtraction, multiplication, and
+            division. The last world mixes them. Finish one world and the next
+            one opens.
           </p>
         </article>
         <article class="card">
-          <p class="kicker">Stack</p>
-          <h2>Django + htmx</h2>
+          <p class="kicker">How we built it</p>
+          <h2>A website anyone can open</h2>
           <p>
-            Django, Postgres, and htmx, hosted on Render with a Neon database.
+            No app store. It runs in the browser, on Django and Postgres, and we
+            host it on Render.
           </p>
         </article>
         <article class="card challenges">
-          <p class="kicker">Challenges</p>
-          <h2>Three harder features</h2>
+          <p class="kicker">What was hard</p>
+          <h2>Three things we spent extra time on</h2>
           <ul>
             <li>
-              <strong>Live battles.</strong> HP and questions update with htmx,
-              and the same form still works if JavaScript is off.
+              <strong>Fights that update live.</strong> When you answer, the
+              health bars and the next question change right there. You do not
+              wait for a whole new page.
             </li>
             <li>
-              <strong>CI and CD.</strong> Every pull request runs lint and tests.
-              Merging to main deploys staging; production is a separate promote
-              step.
+              <strong>Not breaking the live game.</strong> Every change runs
+              tests before it can merge. A practice site updates on its own. The
+              real site only goes live when we promote it.
             </li>
             <li>
-              <strong>AI wizard.</strong> Hints come back as validated JSON,
-              never leak the answer, are limited per player per day, and fall
-              back to a canned hint if the model fails.
+              <strong>The wizard.</strong> It is an AI tutor. It has to explain
+              the steps without giving away the answer, stop after too many
+              hints in one day, and still say something useful if the AI fails.
             </li>
           </ul>
         </article>

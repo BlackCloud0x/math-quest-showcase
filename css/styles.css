@@ -88,7 +88,7 @@ a:hover {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
   margin: 32px 0;
 }
@@ -124,16 +124,37 @@ a:hover {
 }
 
 .challenges ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
   margin: 0;
-  padding-left: 1.15rem;
+  padding: 0;
+  list-style: none;
 }
 
 .challenges li + li {
-  margin-top: 10px;
+  border-left: 2px solid var(--mq-sky);
+  padding-left: 16px;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .hero {
     padding: 28px 20px;
+  }
+
+  .grid,
+  .challenges ul {
+    grid-template-columns: 1fr;
+  }
+
+  .challenges {
+    grid-column: auto;
+  }
+
+  .challenges li + li {
+    border-left: none;
+    padding-left: 0;
+    padding-top: 12px;
+    border-top: 2px solid var(--mq-sky);
   }
 }
